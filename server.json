@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mahdiarsh/quickgrid-product-editor",
+  "title": "QuickGrid WooCommerce MCP Server",
+  "description": "Built-in WooCommerce MCP server inside the QuickGrid WordPress plugin for catalog search, missing-data audits, HPOS sales velocity, and bulk product editing.",
+  "websiteUrl": "https://www.vdpman.com/woocommerce-mcp-server",
+  "repository": {
+    "url": "https://github.com/mahdiarsh/quickgrid-product-editor",
+    "source": "github"
+  },
+  "version": "3.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://{store_domain}/wp-json/quickgrid/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token generated in QuickGrid -> Settings -> AI & MCP (format: Bearer <token>)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
