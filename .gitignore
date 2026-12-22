@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+.env
+.vscode/
+.idea/
+node_modules/
+pro__premium_only/
