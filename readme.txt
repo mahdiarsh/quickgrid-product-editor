@@ -4,7 +4,7 @@ Tags: woocommerce, bulk edit, product editor, spreadsheet, quick edit
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ QuickGrid Pro is distributed as a separate premium package via Freemius with aut
 3. Built-in SEO analyzer with dynamic title templates, variable chips, 12-rule live score, and real-time Google Search preview.
 
 == Changelog ==
+
+= 3.0.1 =
+* Enabled 7-day Pro Free Trial (no credit card required) in Freemius SDK configuration so store owners can evaluate Pro features risk-free directly inside WordPress.
 
 = 3.0.0 =
 * Added opt-in Built-in MCP Server (`/wp-json/quickgrid/v1/mcp`) with Bearer token auth, rate limiting, product search, missing-data audits, and HPOS sales/stock velocity analytics (Pro adds preview-first bulk price updates, product edits, creation & batch rollback).

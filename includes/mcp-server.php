@@ -151,7 +151,7 @@ function qgpe_mcp_handle_discovery() {
     $tools = qgpe_mcp_get_registered_tools();
     return new WP_REST_Response(array(
         'name'            => 'quickgrid-woocommerce-mcp',
-        'version'         => defined('QGPE_VERSION') ? QGPE_VERSION : '3.0.0',
+        'version'         => defined('QGPE_VERSION') ? QGPE_VERSION : '3.0.1',
         'protocolVersion' => QGPE_MCP_PROTOCOL_VERSION,
         'proActive'       => function_exists('qgpe_is_pro_active') && qgpe_is_pro_active(),
         'toolsCount'      => count($tools),
@@ -276,7 +276,7 @@ function qgpe_mcp_handle_rpc($request) {
             ),
             'serverInfo'      => array(
                 'name'    => 'QuickGrid WooCommerce MCP Server',
-                'version' => defined('QGPE_VERSION') ? QGPE_VERSION : '3.0.0',
+                'version' => defined('QGPE_VERSION') ? QGPE_VERSION : '3.0.1',
             ),
         ));
     }
