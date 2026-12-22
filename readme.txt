@@ -4,7 +4,7 @@ Tags: woocommerce, bulk edit, product editor, spreadsheet, quick edit
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.0.1
+Stable tag: 3.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ QuickGrid Pro is distributed as a separate premium package via Freemius with aut
 3. Built-in SEO analyzer with dynamic title templates, variable chips, 12-rule live score, and real-time Google Search preview.
 
 == Changelog ==
+
+= 3.0.2 =
+* Fixed vertical icon alignment inside toolbar action buttons (Tools, Columns, Auto Barcode / SKU / Labels, and Full Screen) so Dashicons sit centered directly opposite their text labels in both LTR and RTL layouts.
 
 = 3.0.1 =
 * Enabled 7-day Pro Free Trial (no credit card required) in Freemius SDK configuration so store owners can evaluate Pro features risk-free directly inside WordPress.

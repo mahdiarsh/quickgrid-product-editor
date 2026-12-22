@@ -4,7 +4,7 @@
  * Plugin Name:       QuickGrid – Quick & Bulk Product Editor for WooCommerce
  * Plugin URI:        https://www.vdpman.com/
  * Description:       Fast inline & full-modal quick product editor for WooCommerce with bulk price updates, UTF-8 CSV import/export, Jalali & Gregorian calendar, change history, and 14 built-in languages.
- * Version:           3.0.1
+ * Version:           3.0.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * WC requires at least: 7.0
@@ -155,7 +155,7 @@ if ( function_exists( 'bqpefw_fs' ) ) {
 
     bqpefw_fs()->add_action( 'after_uninstall', 'bqpefw_fs_uninstall_cleanup' );
     // Plugin Constants
-    define( 'QGPE_VERSION', '3.0.1' );
+    define( 'QGPE_VERSION', '3.0.2' );
     define( 'QGPE_PLUGIN_FILE', __FILE__ );
     define( 'QGPE_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
     define( 'QGPE_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

@@ -76,13 +76,33 @@
 
 .qpe-btn-custom {
     height: 36px !important;
-    line-height: 34px !important;
+    line-height: 1.2 !important;
     padding: 0 16px !important;
     font-size: 13px !important;
     font-weight: 600 !important;
     display: inline-flex !important;
     align-items: center !important;
+    justify-content: center !important;
     gap: 6px !important;
+}
+
+.qpe-btn-custom .dashicons,
+.qpe-btn-custom .dashicons::before {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 16px !important;
+    height: 16px !important;
+    font-size: 16px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    vertical-align: middle !important;
+    flex-shrink: 0 !important;
+}
+
+.qpe-btn-custom > span:not(.dashicons) {
+    line-height: 1.2 !important;
 }
 
 /* Modern Divider Line */

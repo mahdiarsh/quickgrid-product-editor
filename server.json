@@ -8,7 +8,7 @@
     "url": "https://github.com/mahdiarsh/quickgrid-product-editor",
     "source": "github"
   },
-  "version": "3.0.1",
+  "version": "3.0.2",
   "remotes": [
     {
       "type": "streamable-http",
