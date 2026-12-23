@@ -5,7 +5,7 @@
 <h1 align="center">QuickGrid – Quick & Bulk Product Editor for WooCommerce</h1>
 
 <p align="center">
-  <strong>Edit WooCommerce products at spreadsheet speed — with a Built-in MCP Server (Claude &amp; ChatGPT), BYOK AI Assistant, Bulk Pricing, Barcodes, QR Codes, UTF-8 CSV &amp; 14 Languages.</strong>
+  <strong>Edit WooCommerce products at spreadsheet speed — with Free Offline QR Codes, GS1 EAN-13 Barcodes (GTIN) &amp; Thermal SVG Labels, a Built-in MCP Server (Claude &amp; ChatGPT), BYOK AI, Bulk Pricing, UTF-8 CSV &amp; 14 Languages.</strong>
 </p>
 
 <p align="center">
@@ -20,9 +20,11 @@
 <p align="center">
   <a href="https://wordpress.org/plugins/quickgrid-product-editor/?preview=1"><strong>▶ Launch Instant Live Preview (No Signup)</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://demo.vdpman.com/"><strong>Live Pro Demo Store</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://wordpress.org/plugins/quickgrid-product-editor/"><strong>Download Free on WordPress.org</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.vdpman.com/"><strong>Docs &amp; Pro Edition</strong></a>
+  <a href="https://www.vdpman.com/"><strong>Docs &amp; 7-Day Pro Free Trial</strong></a>
 </p>
 
 ---
@@ -71,7 +73,19 @@ QuickGrid 3.0 ships with a **strictly opt-in Model Context Protocol (MCP) Server
 
 ---
 
-## Core Features Included in Free (`v3.0.0`)
+### Built-in Offline QR Codes, GS1 EAN-13 Barcodes (GTIN) & Thermal SVG Labels (100% Free Core)
+
+Unlike BEAR (WOOBE), PW Bulk Edit, or Smart Manager — which require purchasing separate barcode and QR code plugins — QuickGrid includes a complete retail barcode & QR toolkit directly inside the free core edition:
+
+- **Instant Offline Vector QR Codes (Every Product Row):** Powered by a zero-dependency ISO/IEC 18004 SVG generator (no external API calls or tracking). Click any product's QR button to preview, **download crisp SVG**, **download 512×512 PNG**, **print**, or **copy the product URL**.
+- **GS1 EAN-13 Barcode (GTIN) Bulk Generator:** Generate mathematically valid 13-digit EAN-13 barcodes with modulo-10 checksums directly into WooCommerce's native `_global_unique_id` field (supports custom prefixes like `200`, simple & variable products, safe non-overwrite mode, optional copy-to-SKU, inline GTIN column editing, and 1-click barcode SVG download).
+- **Pattern-Based Auto SKU Builder:** Bulk-generate clean SKUs using tokens (`{CAT}`, `{ID}`, `{PID}`, `{SLUG}`, `{ATTR}`, `{RAND}`) with live preview and case formatting.
+- **Pure-SVG Thermal & A4 Barcode Label Printer:** Print crisp vector barcode labels directly from your browser for thermal label printers (**40×25 mm**, **50×30 mm**, **60×40 mm**) and **A4 sticker sheets** — customize Store Name, Title, Price, SKU, Variations, fixed copies or live stock quantity, and auto-create missing EAN-13 codes on the fly.
+- *(Pro also adds **Branded A4 PDF Price List Catalogs** with scannable offline vector QR codes for every product.)*
+
+---
+
+## Core Features Included in Free (`v3.0.3`)
 
 - **Spreadsheet Inline Editor:** Edit titles, regular & sale prices, stock quantity, stock status, SKU, tax status, tax class, backorders, categories, brands, shipping, dates, and thumbnails without page reloads.
 - **Smart Bulk Price Editor:** Increase, decrease, set fixed prices, clear sales, or calculate **Relative Sale Prices (`Sale = Regular - X`)** by percentage or flat amount — with local `Ctrl+Z` / `Ctrl+Y` Undo & Redo.

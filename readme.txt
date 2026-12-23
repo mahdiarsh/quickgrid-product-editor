@@ -1,6 +1,6 @@
 === QuickGrid – Quick & Bulk Product Editor for WooCommerce ===
 Contributors: mahdiyarshabpiray, freemius
-Tags: woocommerce, bulk edit, product editor, spreadsheet, quick edit
+Tags: woocommerce, bulk edit, spreadsheet, barcode, qr code
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -8,13 +8,22 @@ Stable tag: 3.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Lightning-fast spreadsheet product editor for WooCommerce with inline editing, bulk pricing, CSV import/export, and change history.
+Fast WooCommerce spreadsheet bulk editor with inline pricing, offline QR codes, EAN-13 barcodes, thermal SVG labels, CSV/Excel, SEO & MCP AI.
 
 == Description ==
 
-**QuickGrid** turns WooCommerce product management into a fast, clean spreadsheet experience directly inside your WordPress admin. Edit prices, sale prices, stock quantities, SKUs, categories, statuses, images, and technical specifications without reloading pages.
+**QuickGrid** turns WooCommerce product management into a fast, clean spreadsheet workspace directly inside WordPress — with **zero row limits**, **free built-in offline Vector QR Codes, GS1 EAN-13 Barcodes (GTIN), Auto SKU & Thermal SVG Label Printing**, bulk pricing, UTF-8 CSV/Excel, change history, and a built-in **MCP Server for Claude & ChatGPT**.
 
-Learn more and compare Free vs Pro at [QuickGrid Official Website](https://www.vdpman.com/).
+Learn more, try the [Live Pro Demo Store](https://demo.vdpman.com/), or start a **7-Day Pro Free Trial (no credit card required)** at [QuickGrid Official Website](https://www.vdpman.com/).
+
+### Built-in Offline QR Codes, GS1 EAN-13 Barcodes (GTIN) & Thermal SVG Labels (100% Free)
+
+Unlike other WooCommerce bulk editors that require buying separate barcode or QR plugins, QuickGrid ships a complete, offline retail barcode & QR toolkit natively in the free core edition:
+
+* **Instant Offline Vector QR Codes (Every Row)**: Every product row has a 1-click QR Code button powered by a standards-compliant offline ISO/IEC 18004 SVG generator (zero external APIs or tracking). Preview, **download SVG**, **download 512×512 PNG**, **print**, or **copy the product link** instantly.
+* **Valid GS1 EAN-13 Barcode (GTIN) Generator**: Bulk-generate valid 13-digit EAN-13 barcodes with modulo-10 checksums directly into WooCommerce's native `_global_unique_id` (GTIN/EAN) field, with custom prefixes (e.g. `200`), variation support, non-overwrite safety, optional copy-to-SKU, inline GTIN editing, and 1-click barcode SVG download.
+* **Pattern-Based Auto SKU Builder**: Bulk-generate consistent SKUs using dynamic tokens (`{CAT}`, `{ID}`, `{PID}`, `{SLUG}`, `{ATTR}`, `{RAND}`) with live preview and case control.
+* **Pure-SVG Thermal & A4 Barcode Label Printer**: Print razor-sharp vector barcode labels straight from your browser for thermal label printers (`40×25mm`, `50×30mm`, `60×40mm`) and A4 sticker sheets — toggle Store Name, Title, Price, SKU, Variations, fixed copies or match stock quantity, and auto-create missing EAN-13 barcodes on the fly.
 
 ### Included Free Features
 
@@ -63,6 +72,9 @@ Need enterprise bulk workflows and advanced store automation? The standalone **Q
 
 = Does QuickGrid require WooCommerce? =
 Yes, WooCommerce must be installed and activated.
+
+= Does QuickGrid generate WooCommerce QR codes, EAN-13 barcodes (GTIN), and printable thermal labels? =
+Yes! Unlike BEAR, PW Bulk Edit, or Smart Manager, QuickGrid includes the complete Barcode & QR toolkit in the 100% free core plugin: an offline ISO/IEC 18004 Vector QR Code generator on every product row (SVG, 512px PNG & Print, zero external API), bulk GS1 EAN-13 (GTIN) barcode generation with modulo-10 checksum validation, pattern-based Auto SKU generation, and pure-SVG thermal/A4 barcode label printing (40×25mm, 50×30mm, 60×40mm & A4). QuickGrid Pro also exports branded A4 PDF price catalogs with scannable offline QR codes.
 
 = Does QuickGrid work with RTL languages like Persian and Arabic? =
 Yes! QuickGrid includes native RTL styling, Persian/Arabic digit normalization, and built-in Jalali (Shamsi) calendar formatting when Persian is selected.
