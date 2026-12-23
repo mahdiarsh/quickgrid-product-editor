@@ -18,13 +18,17 @@
 </p>
 
 <p align="center">
-  <a href="https://wordpress.org/plugins/quickgrid-product-editor/?preview=1"><strong>▶ Launch Instant Live Preview (No Signup)</strong></a>
+  <a href="https://demo.vdpman.com/?qg_demo_login=1"><strong>▶ Launch 1-Click Live Pro Demo (No Signup)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://demo.vdpman.com/"><strong>Live Pro Demo Store</strong></a>
+  <a href="https://wordpress.org/plugins/quickgrid-product-editor/?preview=1"><strong>Free Playground Preview</strong></a>
   &nbsp;·&nbsp;
   <a href="https://wordpress.org/plugins/quickgrid-product-editor/"><strong>Download Free on WordPress.org</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.vdpman.com/"><strong>Docs &amp; 7-Day Pro Free Trial</strong></a>
+</p>
+
+<p align="center">
+  Created &amp; maintained by <a href="https://www.vdpman.com/mahdiyar-shabpiray"><strong>Mahdiyar Shabpiray</strong></a> (<a href="https://profiles.wordpress.org/mahdiyarshabpiray/">WordPress.org</a> · <a href="https://github.com/mahdiarsh">GitHub</a> · <a href="https://bsky.app/profile/mahdiyarshbpiray.bsky.social">Bluesky</a>)
 </p>
 
 ---
@@ -130,9 +134,11 @@ Need agency-scale automation? **[QuickGrid Pro](https://www.vdpman.com/#pricing)
 
 ---
 
-## Links & Support
+## Author & Links
 
-- **Instant Browser Demo:** https://wordpress.org/plugins/quickgrid-product-editor/?preview=1
+- **Creator:** [Mahdiyar Shabpiray](https://www.vdpman.com/mahdiyar-shabpiray) ([WordPress.org Profile](https://profiles.wordpress.org/mahdiyarshabpiray/) · [GitHub](https://github.com/mahdiarsh) · [Bluesky](https://bsky.app/profile/mahdiyarshbpiray.bsky.social))
+- **1-Click Live Pro Demo:** https://demo.vdpman.com/?qg_demo_login=1
+- **Free Browser Preview (Playground):** https://wordpress.org/plugins/quickgrid-product-editor/?preview=1
 - **WordPress.org Plugin Page:** https://wordpress.org/plugins/quickgrid-product-editor/
 - **Official Website & Pricing:** https://www.vdpman.com/
 - **Support Forum:** https://wordpress.org/support/plugin/quickgrid-product-editor/
